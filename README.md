@@ -18,19 +18,19 @@ de-anonymisation.
 
 NHN is a single shared encoder whose successive stages each implement
 one operator of the human motor-control hierarchy. The full chain is
-$S_1 \to S_2 \to S_3 \to S_4 \to S_5$ (CNS intent →
+**S₁ → S₂ → S₃ → S₄ → S₅** (CNS intent →
 size-principle recruitment → fibre activation → biomechanics → volume
 conduction); the encoder analytically inverts the two linear stages
-$S_5 \circ S_3$ and re-imposes the non-invertible recruitment stage
-$S_2$ as a forward structural prior:
+**S₅ ∘ S₃** and re-imposes the non-invertible recruitment stage
+**S₂** as a forward structural prior:
 
 | Encoder stage | Physiological role |
 |---|---|
-| Volume-conduction unmixing (linear $S_5$ inversion) | spatial demixing across electrodes |
-| Fibre delay whitening (linear $S_3$ inversion) | per-channel temporal whitening |
+| Volume-conduction unmixing (linear S₅ inversion) | spatial demixing across electrodes |
+| Fibre delay whitening (linear S₃ inversion) | per-channel temporal whitening |
 | Synergy projection (1×1 conv + SE gate) | overcomplete activation → synergy coordinates |
-| Henneman-ordered K-WTA (forward $S_2$) | size-principle motor-unit recruitment |
-| Multi-scale FIR (forward $S_3$) | mixed slow/fast twitch dynamics |
+| Henneman-ordered K-WTA (forward S₂) | size-principle motor-unit recruitment |
+| Multi-scale FIR (forward S₃) | mixed slow/fast twitch dynamics |
 
 The same trained encoder is paired with two task-specific emission
 heads:
@@ -45,9 +45,9 @@ Four claims, all proved in the paper appendix:
   inversion stages.
 - **P2**: zero-initialisation safe stacking for the SE-gated synergy
   block.
-- **C3**: $\beta$-regulated sparse recruitment under K-WTA.
+- **C3**: β-regulated sparse recruitment under K-WTA.
 - **P4**: Polyak–Łojasiewicz inequality for K-WTA in the
-  $\delta$-margin regime, yielding linear convergence in the terminal
+  δ-margin regime, yielding linear convergence in the terminal
   phase.
 
 ## Datasets
