@@ -18,10 +18,10 @@ de-anonymisation.
 
 NHN is a single shared encoder whose successive stages each implement
 one operator of the human motor-control hierarchy. The full chain is
-$\,S_1\!\to\!S_2\!\to\!S_3\!\to\!S_4\!\to\!S_5$ (CNS intent →
+$S_1 \to S_2 \to S_3 \to S_4 \to S_5$ (CNS intent →
 size-principle recruitment → fibre activation → biomechanics → volume
 conduction); the encoder analytically inverts the two linear stages
-$S_5\!\circ\!S_3$ and re-imposes the non-invertible recruitment stage
+$S_5 \circ S_3$ and re-imposes the non-invertible recruitment stage
 $S_2$ as a forward structural prior:
 
 | Encoder stage | Physiological role |
@@ -65,7 +65,7 @@ user-, stage-, and long-horizon generalisation splits.
 | Benchmark | Metric | NHN | Best public prior |
 |---|---|---|---|
 | emg2pose Regression (avg) | joint-angle error (°) | **13.27** | 14.36 (vemg2pose) |
-| emg2qwerty zero-shot TDT | greedy CER (%) | **32.71** | 31.90 (Transformer-tiny, $\approx\!550\times$ compute) / 34.00 (S4-large, beam+LM) |
+| emg2qwerty zero-shot TDT | greedy CER (%) | **32.71** | 31.90 (Transformer-tiny, ~550× compute) / 34.00 (S4-large, beam+LM) |
 | emg2qwerty fine-tuned TDT | greedy CER (%) | **6.62** | 6.97 (S4-large) |
 
 Full ablations, mechanism probes, and long-horizon results are in the
